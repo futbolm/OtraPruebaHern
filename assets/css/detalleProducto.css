@@ -1,0 +1,168 @@
+.FlexContenedorDetalleProducto{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    margin: 40px 0px;
+}
+
+.ContenedorFlexImagenesDetalle{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+.imagenPrincipal{
+    width: 470px;
+    height: 430px;
+    border: 2px solid black;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.ContenedorImagenesPequeñas{
+    display: flex;
+    gap: 10px;
+}
+.ContenedorImagenesPequeñas img{
+    width: 110px;
+    height: 110px;
+    border: 1px solid black;
+    opacity: 0.5;
+    border-radius: 10px;
+    cursor: pointer;
+}
+img.selected-active{
+    border: 2px solid red;
+    opacity: 1;
+}
+.ContenedorInfoDetalle .TitleInfoDettale{
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1;
+    width: 90%;
+}
+
+.FlexPuntuacionDetalle{
+    display: flex;
+    align-items: center;
+    padding: 20px 0px ;
+    gap: 10px;
+}
+.FlexPuntuacionDetalle .FlexStarDetalle{
+    color: #bfbfbf;
+}
+
+.SubParrafoDetalle{
+    padding: 10px 0px;
+    font-size: 18px;
+    font-weight: 500;
+    
+}
+.SubParrafoDetalle span{
+    color: #99A1AF;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.FlexCuantity{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 10px 0px;
+}
+
+.ContadoresQuantity{
+    display: flex;
+
+    align-items: center;
+}
+
+.ContadoresQuantity input{
+    width: 50px;
+    height:50px;
+    border: none;
+    border: 2px solid #99A1AF;
+    text-align: center;
+    border-top-left-radius: 5px;
+    border-bottom-left-radius: 5px;
+    outline: none;
+}
+
+.contadores{
+    display: flex;
+    flex-direction: column;
+}
+.contadores .contador{
+    width: 35px;
+    height: 25px;
+    border: 2px solid #99A1AF;;
+    text-align: center;
+    cursor: pointer;
+   
+}
+.contadores .contador:nth-child(1){
+ 
+    border-top-right-radius: 5px;
+}
+.contadores .contador:nth-child(2){
+ 
+    border-bottom-right-radius: 5px;
+}
+.BtnDetalle{
+    margin: 20px 0px;
+}
+.BtnDetalle a button{
+    width: 40%;
+    background-color: var(--orange);
+    border: none;
+    border-radius: 10px;
+    padding: 13px 0px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+
+}
+
+@media (max-width:900px ) {
+ .FlexContenedorDetalleProducto{
+    flex-direction: column;
+    gap: 40px;
+
+
+ }
+ .ContenedorFlexImagenesDetalle{
+    gap: 20px;
+    align-items: center;
+ }
+ .imagenPrincipal{
+    width: 500px;
+    height: 500px;
+
+ }
+}
+
+@media (max-width:600px ) {
+  
+ .imagenPrincipal{
+    width:400px;
+    height: 400px;
+
+ }
+ .ContenedorImagenesPequeñas img{
+    width: 90px;
+    height: 90px;
+ }
+}
+
+
+@media (max-width:400px ) {
+  
+ .imagenPrincipal{
+    width: 300px;
+    height: 300px;
+ }
+ .ContenedorImagenesPequeñas img{
+    width: 70px;
+    height: 70px;
+ }
+}
